@@ -1,0 +1,155 @@
+/* ============================================
+   tugas1.css — Clean Design
+   Tugas 1: Eksplorasi Grid System
+   NASA AZMI SHOBIR · D4 TRPL · UGM
+   ============================================ */
+
+/* ----- GLOBAL ----- */
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+  color: #2d2d2d;
+}
+
+/* ----- NAVBAR ----- */
+.custom-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.75rem 0;
+}
+
+.custom-navbar .navbar-brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1a237e;
+  letter-spacing: 0.5px;
+}
+
+.custom-navbar .nav-link {
+  color: #555;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  background-color: #eef0fb;
+  color: #1a237e;
+  font-weight: 600;
+}
+
+/* ----- HERO ----- */
+.page-hero {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+  padding: 3.5rem 0 3rem;
+}
+
+.hero-sub {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1a237e;
+  margin-bottom: 0.6rem;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 0.6rem;
+}
+
+.hero-desc {
+  font-size: 0.95rem;
+  color: #777;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ----- MAIN SECTION ----- */
+.section-main {
+  padding: 3rem 1rem;
+}
+
+/* ----- CARD ----- */
+.custom-card {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(26, 35, 126, 0.10);
+}
+
+/* Gambar card */
+.card-img {
+  height: 195px;
+  object-fit: cover;
+}
+
+/* Tag kategori di atas judul */
+.card-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #1a237e;
+  background-color: #eef0fb;
+  padding: 0.2rem 0.65rem;
+  border-radius: 20px;
+  margin-bottom: 0.6rem;
+}
+
+.card-body {
+  padding: 1.25rem 1.4rem;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.875rem;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+/* ----- TOMBOL ----- */
+.btn-custom {
+  background-color: #1a237e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-custom:hover {
+  background-color: #283593;
+  color: #ffffff;
+}
+
+/* ----- FOOTER ----- */
+.custom-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e9ecef;
+  padding: 1.5rem 0;
+  font-size: 0.82rem;
+  color: #888;
+  margin-top: 1rem;
+}
